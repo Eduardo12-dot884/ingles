@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eef4ff">
+  <meta name="description" content="AulaQuest: aplicación interactiva para estudiar las unidades 5 y 6 de English Workbook 1.">
+  <title>AulaQuest | English Workbook 1</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="AulaQuest, inicio" data-action="home">
+        <span class="brand-mark">AQ</span>
+        <span class="brand-copy"><strong>AulaQuest</strong><small>Aprende a tu ritmo</small></span>
+      </a>
+
+      <div class="side-label">MENÚ</div>
+      <nav class="main-nav">
+        <button class="nav-link active" type="button" data-view="home"><span class="nav-icon">⌂</span>Inicio</button>
+        <button class="nav-link" type="button" data-view="topics"><span class="nav-icon">▦</span>Temas de estudio</button>
+        <button class="nav-link" type="button" data-view="progress"><span class="nav-icon">▤</span>Mi progreso</button>
+      </nav>
+
+      <section class="sidebar-progress" aria-label="Progreso general">
+        <div class="side-label">TU AVANCE</div>
+        <div class="progress-line"><span id="side-progress-bar"></span></div>
+        <div class="side-progress-row"><strong id="side-progress-value">0%</strong><span id="side-progress-count">0 de 7 temas</span></div>
+      </section>
+
+      <div class="sidebar-bottom">
+        <div class="source-mini"><span class="source-icon">▣</span><div><strong>English Workbook 1</strong><small>Unidades 5 y 6 · págs. 63–82</small></div></div>
+        <button class="nav-link" type="button" id="theme-toggle"><span class="nav-icon" id="theme-icon">◐</span><span id="theme-label">Modo oscuro</span></button>
+        <button class="nav-link danger-link" type="button" id="reset-progress"><span class="nav-icon">↺</span>Borrar progreso</button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="topbar-kicker">TU ESPACIO DE APRENDIZAJE</div>
+        <div class="topbar-right"><span class="offline-pill"><i></i> Funciona sin conexión</span><button class="theme-toggle-top" type="button" id="theme-toggle-top" aria-label="Cambiar tema" title="Cambiar tema">◐</button><span class="avatar">AQ</span></div>
+      </header>
+      <section id="screen" class="screen" aria-live="polite" aria-busy="false"></section>
+      <footer class="app-footer"><span>AulaQuest</span><span>Contenido basado en English Workbook 1 · Unidades 5 y 6</span></footer>
+    </main>
+  </div>
+  <noscript><div class="noscript">Activa JavaScript en tu navegador para utilizar AulaQuest.</div></noscript>
+</body>
+</html>
